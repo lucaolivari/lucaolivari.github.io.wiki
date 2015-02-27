@@ -1,3 +1,1 @@
-
-***
 Copyright Luca Olivari (C)
